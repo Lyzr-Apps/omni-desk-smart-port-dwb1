@@ -1,0 +1,14 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_voice": false,
+  "has_knowledge_base": true,
+  "schema": {
+    "reply": "string",
+    "confidence": "string (high|medium|low)",
+    "suggested_actions": "string",
+    "category": "string"
+  }
+}

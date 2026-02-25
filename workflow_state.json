@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "chat_support_agent": {
+      "agent_id": "699e8959c9b34476ada166e5",
+      "type": "chat_kb"
+    },
+    "voice_support_agent": {
+      "agent_id": "699e89716cb37942e55165a5",
+      "type": "voice"
+    },
+    "email_support_agent": {
+      "agent_id": "699e8982d63547f9b7249196",
+      "type": "email_kb_tools"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699e8942e9e49857cb7b431e",
+    "name": "lyzr_support_kb"
+  }
+}

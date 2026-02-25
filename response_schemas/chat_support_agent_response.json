@@ -1,0 +1,20 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_id": "699e8959c9b34476ada166e5",
+  "description": "Handles real-time text-based customer conversations, searches lyzr.ai knowledge base to provide accurate answers, manages conversation context",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "reply": "string",
+    "confidence": "string",
+    "suggested_actions": "string",
+    "category": "string"
+  },
+  "example_response": {
+    "reply": "The chat reply to the customer",
+    "confidence": "Confidence level in the response based on KB match",
+    "suggested_actions": "Comma-separated suggested follow-up actions if any",
+    "category": "Category of the query like billing, technical, general, product"
+  }
+}

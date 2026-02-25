@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Support Agent",
+  "agent_id": "699e89716cb37942e55165a5",
+  "description": "Handles inbound customer voice calls, listens to queries and responds verbally using knowledge base content, handles spoken Q&A",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

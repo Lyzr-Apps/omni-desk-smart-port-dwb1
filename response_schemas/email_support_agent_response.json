@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Support Agent",
+  "agent_id": "699e8982d63547f9b7249196",
+  "description": "Reads incoming email tickets, drafts accurate reply using knowledge base, sends response via Gmail after agent review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject": "string",
+    "draft_reply": "string",
+    "category": "string",
+    "priority": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "subject": "Email subject line",
+    "draft_reply": "The drafted email reply body",
+    "category": "Category of the email ticket",
+    "priority": "Priority level of the ticket",
+    "summary": "Brief summary of the customer issue and drafted response"
+  }
+}
