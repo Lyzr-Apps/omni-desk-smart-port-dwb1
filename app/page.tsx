@@ -36,7 +36,6 @@ import {
   HiOutlineChevronRight,
   HiOutlineEllipsisVertical,
 } from 'react-icons/hi2'
-import { Loader2 } from 'lucide-react'
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
@@ -560,7 +559,7 @@ function ChatView({ showSample, setActiveAgentId }: { showSample: boolean; activ
                     <div className="flex justify-start">
                       <div className="bg-secondary rounded-2xl rounded-bl-sm px-4 py-3">
                         <div className="flex items-center gap-2">
-                          <Loader2 className="h-3 w-3 animate-spin" />
+                          <HiOutlineArrowPath className="h-3 w-3 animate-spin" />
                           <span className="text-xs text-muted-foreground">Agent is typing...</span>
                         </div>
                       </div>
@@ -574,7 +573,7 @@ function ChatView({ showSample, setActiveAgentId }: { showSample: boolean; activ
                 <div className="flex gap-2">
                   <Input placeholder="Type your message..." value={inputValue} onChange={(e) => setInputValue(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSendMessage() } }} className="flex-1" disabled={loading} />
                   <Button onClick={handleSendMessage} disabled={loading || !inputValue.trim()} size="default">
-                    {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <HiOutlinePaperAirplane className="h-4 w-4" />}
+                    {loading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin" /> : <HiOutlinePaperAirplane className="h-4 w-4" />}
                   </Button>
                 </div>
               </div>
@@ -587,7 +586,7 @@ function ChatView({ showSample, setActiveAgentId }: { showSample: boolean; activ
               <div className="w-full max-w-md flex gap-2">
                 <Input placeholder="Type your message..." value={inputValue} onChange={(e) => setInputValue(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSendMessage() } }} className="flex-1" disabled={loading} />
                 <Button onClick={handleSendMessage} disabled={loading || !inputValue.trim()}>
-                  {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <HiOutlinePaperAirplane className="h-4 w-4" />}
+                  {loading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin" /> : <HiOutlinePaperAirplane className="h-4 w-4" />}
                 </Button>
               </div>
             </div>
@@ -840,7 +839,7 @@ function VoiceView({ showSample, setActiveAgentId }: { showSample: boolean; acti
               )}
               {callStatus === 'connecting' && (
                 <div className="flex items-center gap-2 justify-center">
-                  <Loader2 className="h-5 w-5 animate-spin text-primary" />
+                  <HiOutlineArrowPath className="h-5 w-5 animate-spin text-primary" />
                   <p className="text-lg font-medium text-foreground">Connecting...</p>
                 </div>
               )}
@@ -901,7 +900,7 @@ function VoiceView({ showSample, setActiveAgentId }: { showSample: boolean; acti
             </div>
             {thinkingState && (
               <div className="flex items-center gap-2 mt-1">
-                <Loader2 className="h-3 w-3 animate-spin text-muted-foreground" />
+                <HiOutlineArrowPath className="h-3 w-3 animate-spin text-muted-foreground" />
                 <span className="text-xs text-muted-foreground">Agent is thinking...</span>
               </div>
             )}
@@ -1180,7 +1179,7 @@ function EmailView({ showSample, setActiveAgentId }: { showSample: boolean; acti
                       <div className="flex items-center justify-between mb-3">
                         <h4 className="text-sm font-semibold text-foreground">AI-Drafted Reply</h4>
                         <Button onClick={handleDraftReply} disabled={draftLoading} size="sm" variant="outline">
-                          {draftLoading ? <Loader2 className="h-3 w-3 animate-spin mr-1.5" /> : <HiOutlineBolt className="h-3 w-3 mr-1.5" />}
+                          {draftLoading ? <HiOutlineArrowPath className="h-3 w-3 animate-spin mr-1.5" /> : <HiOutlineBolt className="h-3 w-3 mr-1.5" />}
                           {draftLoading ? 'Drafting...' : 'Generate Draft'}
                         </Button>
                       </div>
@@ -1205,7 +1204,7 @@ function EmailView({ showSample, setActiveAgentId }: { showSample: boolean; acti
 
                       <div className="flex gap-2">
                         <Button disabled={!draftReply.trim() || replyLoading} onClick={handleSendReply}>
-                          {replyLoading ? <Loader2 className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlinePaperAirplane className="h-4 w-4 mr-1.5" />}
+                          {replyLoading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlinePaperAirplane className="h-4 w-4 mr-1.5" />}
                           {replyLoading ? 'Sending...' : 'Send Reply'}
                         </Button>
                         <Button variant="outline" onClick={() => { setDraftReply(''); setDraftMeta({}); setReplyResult('') }}>Clear</Button>
@@ -1249,7 +1248,7 @@ function EmailView({ showSample, setActiveAgentId }: { showSample: boolean; acti
               )}
               <div className="flex gap-2">
                 <Button onClick={handleSendEmail} disabled={sendLoading || !composeForm.to || !composeForm.subject || !composeForm.body}>
-                  {sendLoading ? <Loader2 className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlinePaperAirplane className="h-4 w-4 mr-1.5" />}
+                  {sendLoading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlinePaperAirplane className="h-4 w-4 mr-1.5" />}
                   {sendLoading ? 'Sending...' : 'Send Email'}
                 </Button>
                 <Button variant="outline" onClick={() => { setComposeForm({ to: '', subject: '', body: '' }); setSendResult('') }}>Clear</Button>
@@ -1266,13 +1265,13 @@ function EmailView({ showSample, setActiveAgentId }: { showSample: boolean; acti
                 <p className="text-sm text-muted-foreground">Retrieve recent emails from your connected Gmail account</p>
               </div>
               <Button onClick={handleFetchEmails} disabled={fetchLoading}>
-                {fetchLoading ? <Loader2 className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlineArrowPath className="h-4 w-4 mr-1.5" />}
+                {fetchLoading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlineArrowPath className="h-4 w-4 mr-1.5" />}
                 {fetchLoading ? 'Fetching...' : 'Fetch Emails'}
               </Button>
             </div>
             {fetchLoading && (
               <div className="flex items-center gap-2 p-4 text-sm text-muted-foreground">
-                <Loader2 className="h-4 w-4 animate-spin" />
+                <HiOutlineArrowPath className="h-4 w-4 animate-spin" />
                 Retrieving emails from Gmail...
               </div>
             )}
@@ -1339,7 +1338,7 @@ function KnowledgeBaseView() {
         <div className="flex items-center gap-3">
           <input ref={fileInputRef} type="file" accept=".pdf,.docx,.txt" onChange={handleUpload} className="hidden" id="kb-upload" />
           <Button onClick={() => fileInputRef.current?.click()} disabled={uploading} variant="outline">
-            {uploading ? <Loader2 className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlineDocumentArrowUp className="h-4 w-4 mr-1.5" />}
+            {uploading ? <HiOutlineArrowPath className="h-4 w-4 animate-spin mr-1.5" /> : <HiOutlineDocumentArrowUp className="h-4 w-4 mr-1.5" />}
             {uploading ? 'Uploading...' : 'Choose File'}
           </Button>
           <Button onClick={() => fetchDocuments(RAG_ID)} disabled={loading} variant="ghost" size="sm">
@@ -1358,7 +1357,7 @@ function KnowledgeBaseView() {
         {error && <p className="p-4 text-sm text-red-600">{error}</p>}
         {loading && docs.length === 0 ? (
           <div className="p-8 text-center">
-            <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2 text-muted-foreground" />
+            <HiOutlineArrowPath className="h-6 w-6 animate-spin mx-auto mb-2 text-muted-foreground" />
             <p className="text-sm text-muted-foreground">Loading documents...</p>
           </div>
         ) : docs.length === 0 ? (

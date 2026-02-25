@@ -115,6 +115,13 @@ function normalizeResponse(parsed: any): NormalizedAgentResponse {
 }
 
 /**
+ * GET /api/agent — Health check
+ */
+export async function GET() {
+  return NextResponse.json({ success: true, status: 'ok', message: 'Agent API is running' })
+}
+
+/**
  * POST /api/agent
  *
  * Two modes, both POST:
